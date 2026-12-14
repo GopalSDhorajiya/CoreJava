@@ -6,6 +6,8 @@ class List1{
         list.add(2);
         list.add(3);
         list.add(4);
+        list.add(90);
+        list.add(80);
 
         System.out.println(list);
 
@@ -19,6 +21,10 @@ class List1{
 
         System.out.println(list);
 
+        System.out.println(list.contains(7));
 
+        System.out.println(list.indexOf(90)); // finding index or -1
+
+        System.out.println(list.lastIndexOf(7));
     }
 }
